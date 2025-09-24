@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - Aesthetic Whispers</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <h1>Aesthetic Whispers</h1>
+            </div>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Gallery</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="signin.html" class="account-link">Account</a></li>
+                    <li><a href="admin.html" class="admin-link">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="cart-button">
+                <a href="cart.html" class="active">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">3</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Checkout</h1>
+        <p>Complete your purchase</p>
+    </div>
+</section>
+
+<section class="checkout-section">
+    <div class="container">
+        <div class="checkout-progress">
+            <div class="progress-step active">
+                <div class="step-number">1</div>
+                <div class="step-label">Shipping</div>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-step active">
+                <div class="step-number">2</div>
+                <div class="step-label">Payment</div>
+            </div>
+            <div class="progress-line"></div>
+            <div class="progress-step">
+                <div class="step-number">3</div>
+                <div class="step-label">Confirmation</div>
+            </div>
+        </div>
+        
+        <div class="checkout-content">
+            <div class="checkout-form-container">
+                <form class="checkout-form">
+                    <div class="form-section">
+                        <h2>Shipping Information</h2>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="first-name">First Name</label>
+                                <input type="text" id="first-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="last-name">Last Name</label>
+                                <input type="text" id="last-name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Street Address</label>
+                            <input type="text" id="address" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City</label>
+                                <input type="text" id="city" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="state">State/Province</label>
+                                <input type="text" id="state" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="zip">Zip/Postal Code</label>
+                                <input type="text" id="zip" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country</label>
+                                <select id="country" required>
+                                    <option value="">Select Country</option>
+                                    <option value="US">United States</option>
+                                    <option value="CA">Canada</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="AU">Australia</option>
+                                    <option value="FR">France</option>
+                                    <option value="DE">Germany</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group checkbox-item">
+                            <input type="checkbox" id="save-info">
+                            <label for="save-info">Save this information for next time</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h2>Shipping Method</h2>
+                        <div class="shipping-options">
+                            <div class="shipping-option">
+                                <input type="radio" name="shipping" id="standard" checked>
+                                <label for="standard">
+                                    <div class="option-info">
+                                        <div class="option-name">Standard Shipping</div>
+                                        <div class="option-description">Delivery in 5-7 business days</div>
+                                    </div>
+                                    <div class="option-price">£5.99</div>
+                                </label>
+                            </div>
+                            <div class="shipping-option">
+                                <input type="radio" name="shipping" id="express">
+                                <label for="express">
+                                    <div class="option-info">
+                                        <div class="option-name">Express Shipping</div>
+                                        <div class="option-description">Delivery in 2-3 business days</div>
+                                    </div>
+                                    <div class="option-price">£12.99</div>
+                                </label>
+                            </div>
+                            <div class="shipping-option">
+                                <input type="radio" name="shipping" id="overnight">
+                                <label for="overnight">
+                                    <div class="option-info">
+                                        <div class="option-name">Overnight Shipping</div>
+                                        <div class="option-description">Delivery next business day</div>
+                                    </div>
+                                    <div class="option-price">£24.99</div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h2>Payment Information</h2>
+                        <div class="payment-methods">
+                            <div class="payment-method">
+                                <input type="radio" name="payment" id="credit-card" checked>
+                                <label for="credit-card">Credit Card</label>
+                            </div>
+                            <div class="payment-method">
+                                <input type="radio" name="payment" id="paypal">
+                                <label for="paypal">PayPal</label>
+                            </div>
+                        </div>
+                        
+                        <div class="credit-card-form">
+                            <div class="form-group">
+                                <label for="card-name">Name on Card</label>
+                                <input type="text" id="card-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="card-number">Card Number</label>
+                                <input type="text" id="card-number" placeholder="XXXX XXXX XXXX XXXX" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiry">Expiration Date</label>
+                                    <input type="text" id="expiry" placeholder="MM/YY" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">CVV</label>
+                                    <input type="text" id="cvv" placeholder="XXX" required>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="paypal-form" style="display: none;">
+                            <p>You will be redirected to PayPal to complete your payment.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="form-section">
+                        <h2>Billing Address</h2>
+                        <div class="form-group checkbox-item">
+                            <input type="checkbox" id="same-address" checked>
+                            <label for="same-address">Same as shipping address</label>
+                        </div>
+                        
+                        <div class="billing-address-form" style="display: none;">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="billing-first-name">First Name</label>
+                                    <input type="text" id="billing-first-name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="billing-last-name">Last Name</label>
+                                    <input type="text" id="billing-last-name">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="billing-address">Street Address</label>
+                                <input type="text" id="billing-address">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="billing-city">City</label>
+                                    <input type="text" id="billing-city">
+                                </div>
+                                <div class="form-group">
+                                    <label for="billing-state">State/Province</label>
+                                    <input type="text" id="billing-state">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="billing-zip">Zip/Postal Code</label>
+                                    <input type="text" id="billing-zip">
+                                </div>
+                                <div class="form-group">
+                                    <label for="billing-country">Country</label>
+                                    <select id="billing-country">
+                                        <option value="">Select Country</option>
+                                        <option value="US">United States</option>
+                                        <option value="CA">Canada</option>
+                                        <option value="UK">United Kingdom</option>
+                                        <option value="AU">Australia</option>
+                                        <option value="FR">France</option>
+                                        <option value="DE">Germany</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <a href="cart.html" class="btn-secondary">Return to Cart</a>
+                        <button type="submit" class="btn-primary">Complete Order</button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="order-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-items">
+                    <div class="summary-item">
+                        <div class="summary-item-details">
+                            <div class="summary-item-image">
+                                <img src="assets/colorful-art.jpg" alt="Colorful Abstraction">
+                            </div>
+                            <div class="summary-item-info">
+                                <h4>Colorful Abstraction</h4>
+                                <p>By Maria Reynolds</p>
+                                <p>Quantity: 1</p>
+                            </div>
+                        </div>
+                        <div class="summary-item-price">£129.99</div>
+                    </div>
+                    <div class="summary-item">
+                        <div class="summary-item-details">
+                            <div class="summary-item-image">
+                                <img src="assets/urban.jpg" alt="Urban Nights">
+                            </div>
+                            <div class="summary-item-info">
+                                <h4>Urban Nights</h4>
+                                <p>By Alex Chen</p>
+                                <p>Quantity: 2</p>
+                            </div>
+                        </div>
+                        <div class="summary-item-price">£359.98</div>
+                    </div>
+                </div>
+                
+                <div class="summary-subtotal">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span>£489.97</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span>£5.99</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax</span>
+                        <span>£39.20</span>
+                    </div>
+                </div>
+                
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span>£535.16</span>
+                </div>
+                
+                <div class="promo-code">
+                    <div class="form-group">
+                        <label for="promo">Promo Code</label>
+                        <div class="promo-input">
+                            <input type="text" id="promo" placeholder="Enter promo code">
+                            <button type="button" class="btn-apply">Apply</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="secure-checkout">
+                    <div class="secure-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <p>Secure Checkout</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Aesthetic Whispers</h2>
+                <p>Discover unique art pieces from talented artists around the world. Aesthetic Whispers connects art lovers with creators.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">Featured Art</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="#">Artists</a></li>
+                        <li><a href="#">Testimonials</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>123 Art Street, EH9 1QF, Edinburgh, United Kingdom</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>hello@artsphere.com</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span>(123) 456-7890</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Aesthetic Whispers. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                    </svg>
+                </a>
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Mobile menu toggle
+    const mobileToggle = document.querySelector('.mobile-toggle');
+    const nav = document.querySelector('nav');
+    
+    mobileToggle.addEventListener('click', function() {
+        this.classList.toggle('active');
+        nav.classList.toggle('active');
+    });
+    
+    // Payment method toggle
+    const creditCardRadio = document.getElementById('credit-card');
+    const paypalRadio = document.getElementById('paypal');
+    const creditCardForm = document.querySelector('.credit-card-form');
+    const paypalForm = document.querySelector('.paypal-form');
+    
+    creditCardRadio.addEventListener('change', function() {
+        if (this.checked) {
+            creditCardForm.style.display = 'block';
+            paypalForm.style.display = 'none';
+        }
+    });
+    
+    paypalRadio.addEventListener('change', function() {
+        if (this.checked) {
+            creditCardForm.style.display = 'none';
+            paypalForm.style.display = 'block';
+        }
+    });
+    
+    // Same as shipping address toggle
+    const sameAddressCheckbox = document.getElementById('same-address');
+    const billingAddressForm = document.querySelector('.billing-address-form');
+    
+    sameAddressCheckbox.addEventListener('change', function() {
+        if (this.checked) {
+            billingAddressForm.style.display = 'none';
+        } else {
+            billingAddressForm.style.display = 'block';
+        }
+    });
+</script>
+</body>
+</html>
